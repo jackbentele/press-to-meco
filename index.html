@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Press To Meco</title>
+<!-- a navy and red sail on sand, inline so there's no favicon.ico request to 404 -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f6d290'/%3E%3Cpath d='M15 4V23H5Z' fill='%2308375e'/%3E%3Cpath d='M17 7L27 23H17Z' fill='%23db3c14'/%3E%3Cpath d='M4 25H28L25 29H7Z' fill='%2308375e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style/ui.css">
+<script type="importmap">
+{ "imports": {
+    "three": "./vendor/three/three.module.min.js",
+    "three/addons/": "./vendor/three/addons/"
+} }
+</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="boot">
+  <h1>PRESS TO MECO</h1>
+  <p class="sub">One-design fleet racing</p>
+  <button id="sail" class="btn go" disabled>Loading…</button>
+  <p id="bootMsg"></p>
+</div>
+<div id="stats"></div>
+<canvas id="windDebug" width="64" height="64"></canvas>
+<script>
+// Runs before the game's module, so a browser that can't run it says why instead of showing
+// "Loading…" forever: no import maps (Safari before 16.4), a file that didn't load, or an error
+// before the game finished booting. main.js reports its own boot failure through bootFail too.
+(function () {
+  var failed = false;
+  function say(text) {
+    var msg = document.getElementById('bootMsg');
+    msg.textContent = text;
+    msg.style.display = 'block';
+  }
+  window.bootFail = function (text) {
+    var btn = document.getElementById('sail');
+    if (failed || !btn.disabled) return;   // the first reason wins, and a booted game is left alone
+    failed = true;
+    btn.textContent = "Can't start";
+    say(text);
+  };
+  var maps = window.HTMLScriptElement && HTMLScriptElement.supports && HTMLScriptElement.supports('importmap');
+  if (!maps) bootFail('This browser is too old for the game. It needs Safari 16.4 or later (from Software Update) or a current Google Chrome.');
+  window.addEventListener('error', function (e) {
+    bootFail('Something went wrong while loading (' + e.message + '). Try reloading the page.');
+  });
+  setTimeout(function () {
+    if (!failed && document.getElementById('sail').disabled) say('Still loading. If nothing changes, reload the page.');
+  }, 30000);
+})();
+</script>
+<script type="module" src="./src/main.js" onerror="bootFail('The game files did not load. Reload the page, and if it keeps happening, open the link in Google Chrome.')"></script>
+</body>
+</html>

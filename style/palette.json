@@ -1,0 +1,111 @@
+{
+  "source": [
+    "gen/out/style_round1/style_a_chase.png",
+    "gen/out/style_round1/style_a_rounding.png",
+    "gen/out/style_round1/style_a_start.png",
+    "gen/out/style_round1/style_a_topdown.png",
+    "gen/out/style_round2/a2_downwind.png",
+    "gen/out/style_round2/a2_fresh.png",
+    "gen/out/style_round2/a2_gate.png",
+    "gen/out/style_round2/a2_light.png",
+    "gen/out/style_round2/a2_onboard.png",
+    "gen/out/style_round2/a2_topdown.png",
+    "gen/out/style_round2/a2_wide.png"
+  ],
+  "colours": [
+    {
+      "hex": "#013e66",
+      "share": 0.1019
+    },
+    {
+      "hex": "#07466c",
+      "share": 0.0641
+    },
+    {
+      "hex": "#01547e",
+      "share": 0.0556
+    },
+    {
+      "hex": "#0f5a7c",
+      "share": 0.0226
+    },
+    {
+      "hex": "#02638c",
+      "share": 0.0686
+    },
+    {
+      "hex": "#175f7f",
+      "share": 0.0221
+    },
+    {
+      "hex": "#07678c",
+      "share": 0.0894
+    },
+    {
+      "hex": "#724f4b",
+      "share": 0.032
+    },
+    {
+      "hex": "#1c7796",
+      "share": 0.0898
+    },
+    {
+      "hex": "#29849f",
+      "share": 0.0719
+    },
+    {
+      "hex": "#4d90a0",
+      "share": 0.0577
+    },
+    {
+      "hex": "#b8a575",
+      "share": 0.046
+    },
+    {
+      "hex": "#bdc4b6",
+      "share": 0.0677
+    },
+    {
+      "hex": "#e3cea4",
+      "share": 0.0671
+    },
+    {
+      "hex": "#f6d290",
+      "share": 0.0532
+    },
+    {
+      "hex": "#fbdea8",
+      "share": 0.0903
+    }
+  ],
+  "roles": {
+    "_note": "Curated from the style-A frames: sea and sky from the median-cut colours above, accents from medians of saturated pixels. Shaders use these by name; docs/STYLE.md says where each goes. sky_* run from the horizon (sky_horizon) up to the zenith (sky_zenith); sea_haze is the far water at the horizon. Both were sampled from style_a_chase and a2_light. telltale_green is the starboard yarn colour (the frames show red and green yarns). hull_white and wave_green are Wave's own paint: a white hull, a shade lighter than the sails so it reads white beside them, and a sea-green stripe. paper and paper_shade are the UI's card stock and the wall behind the start screen's posters (style/ui.css).",
+    "sea_gust": "#013e66",
+    "sea_dark": "#07466c",
+    "sea_mid": "#02638c",
+    "sea_light": "#1c7796",
+    "sea_glint": "#4d90a0",
+    "sea_haze": "#57a2bb",
+    "foam": "#ece0c2",
+    "sky_horizon": "#fbdea8",
+    "sky_high": "#f6d290",
+    "sky_mid": "#d8cdb0",
+    "sky_zenith": "#b8c3be",
+    "coast_sun": "#b8a575",
+    "coast_haze": "#7794a3",
+    "shadow_warm": "#724f4b",
+    "sail_cream": "#ece0c2",
+    "sail_shade": "#bdc4b6",
+    "navy": "#08375e",
+    "vermilion": "#db3c14",
+    "mustard": "#eda717",
+    "buoy_orange": "#e27542",
+    "mark_yellow": "#eda717",
+    "telltale_green": "#3f8f5a",
+    "harvest_gold": "#c9a633",
+    "hull_white": "#fbf7ec",
+    "wave_green": "#1f8a62",
+    "paper": "#f6ead0",
+    "paper_shade": "#e7dabb"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "horizon_bay": {
+    "width": 2688,
+    "height": 199,
+    "source": "gen/out/horizon_round1/horizon_bay.png",
+    "crop_rows": [
+      759,
+      958
+    ]
+  },
+  "horizon_islands": {
+    "width": 2688,
+    "height": 112,
+    "source": "gen/out/horizon_round1/horizon_islands.png",
+    "crop_rows": [
+      902,
+      1014
+    ]
+  },
+  "cape_town": {
+    "width": 2688,
+    "height": 273,
+    "source": "gen/out/horizon_cape/cape_town.png",
+    "crop_rows": [
+      643,
+      916
+    ]
+  },
+  "cape_spit": {
+    "width": 2688,
+    "height": 181,
+    "source": "gen/out/horizon_cape/cape_spit.png",
+    "crop_rows": [
+      770,
+      951
+    ]
+  },
+  "cape_far": {
+    "width": 2688,
+    "height": 88,
+    "source": "gen/out/horizon_cape/cape_far.png",
+    "crop_rows": [
+      933,
+      1021
+    ]
+  },
+  "galv_kemah": {
+    "width": 2688,
+    "height": 299,
+    "source": "gen/out/horizon_galveston/galv_kemah.png",
+    "crop_rows": [
+      691,
+      990
+    ]
+  },
+  "galv_south": {
+    "width": 2688,
+    "height": 187,
+    "source": "gen/out/horizon_galveston/galv_south.png",
+    "crop_rows": [
+      868,
+      1055
+    ]
+  },
+  "galv_north": {
+    "width": 2688,
+    "height": 194,
+    "source": "gen/out/horizon_galveston/galv_north.png",
+    "crop_rows": [
+      688,
+      882
+    ]
+  },
+  "sf_city": {
+    "width": 2688,
+    "height": 447,
+    "source": "gen/out/horizon_sf/sf_city.png",
+    "crop_rows": [
+      574,
+      1021
+    ]
+  },
+  "sf_gate": {
+    "width": 2688,
+    "height": 363,
+    "source": "gen/out/horizon_sf/sf_gate.png",
+    "crop_rows": [
+      584,
+      947
+    ]
+  },
+  "sf_marin": {
+    "width": 2688,
+    "height": 339,
+    "source": "gen/out/horizon_sf/sf_marin.png",
+    "crop_rows": [
+      701,
+      1040
+    ]
+  },
+  "akl_city": {
+    "width": 2688,
+    "height": 346,
+    "source": "gen/out/horizon_auckland/akl_city.png",
+    "crop_rows": [
+      669,
+      1015
+    ]
+  },
+  "akl_gulf": {
+    "width": 2688,
+    "height": 149,
+    "source": "gen/out/horizon_auckland/akl_gulf.png",
+    "crop_rows": [
+      756,
+      905
+    ]
+  },
+  "akl_rangitoto": {
+    "width": 2688,
+    "height": 228,
+    "source": "gen/out/horizon_auckland/akl_rangitoto.png",
+    "crop_rows": [
+      558,
+      786
+    ]
+  }
+}
